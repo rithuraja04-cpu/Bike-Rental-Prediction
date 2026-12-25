@@ -1,0 +1,15 @@
+gitignore_content = """
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+.DS_Store
+"""
+
+gitignore_path = project_path / ".gitignore"
+
+with open(gitignore_path, "w", encoding="utf-8") as file:
+    file.write(gitignore_content.strip() + "\n")
+
+print(".gitignore created successfully!")
